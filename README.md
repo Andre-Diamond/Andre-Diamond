@@ -8,5 +8,3 @@
 - ⚡ Fun fact: Wi-Fi signals can be used to count people in a room, even if they don't have a device.
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Andre-Diamond&theme=dark)](https://git.io/streak-stats)
-
-![snake gif](https://github.com/Andre-Diamond/Andre-Diamond/blob/output/github-contribution-grid-snake-dark.svg)
