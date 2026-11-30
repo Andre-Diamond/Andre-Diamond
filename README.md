@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working on [archive-oracle](https://github.com/SingularityNET-Archive/archive-oracle), [snet-doc-manager](https://github.com/SingularityNET-Archive/snet-doc-manager), [treasury-dashboard](https://github.com/treasuryguild/treasury-dashboard), [treasury-dapp](https://github.com/treasuryguild/treasury-dapp) and [treasury-guild-dapp](https://github.com/treasuryguild/treasury-guild-dapp)
+- 🔭 I’m currently working on [Treasury Guild](https://github.com/treasuryguild/treasury-guild) and [Mesh Multisig](https://github.com/MeshJS/multisig)
 - 🌱 I’m currently learning [Midnight](https://midnight.network) and [Polkadot](https://polkadot.network/development/docs/)
 - 👯 I’m looking to collaborate on governance tools
 - 💬 Ask me about Cardano, Project Catalyst, Midnight and Singularity NET
